@@ -1,0 +1,12 @@
+/* Custom Scrollbar */
+#chat {
+  scrollbar-width: thin;
+  scrollbar-color: #91e24b #E5E7EB;
+}
+#chat::-webkit-scrollbar {
+  width: 6px;
+}
+#chat::-webkit-scrollbar-thumb {
+  background: #c14be2;
+  border-radius: 3px;
+}
